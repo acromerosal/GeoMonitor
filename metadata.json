@@ -1,0 +1,5 @@
+{
+  "name": "GeoSeismic Monitor",
+  "description": "An interactive geological event dashboard featuring dynamic mapping, real-time visualization styles, and fluid animations.",
+  "requestFramePermissions": []
+}
